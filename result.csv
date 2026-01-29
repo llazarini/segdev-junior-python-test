@@ -1,0 +1,5 @@
+policy_id,broker_id,channel,product,premium,start_date,issue_date,payment_date,cancel_date,endorsement_type,discount_code,campaign
+P1,B1,BROKER,AUTO,1500,2026-01-05,2026-01-02,2026-01-10,,NONE,,
+P2,B1,DIRECT,HOME,180,2026-01-03,2026-01-03,2026-01-04,,NONE,PROMO10,
+P3,B2,AFFILIATE,LIFE,800,2026-01-10,2026-01-08,2026-01-30,,UPGRADE,,LIFE_Q1_PUSH
+P4,B3,BROKER,HOME,2200,2026-01-01,2026-01-01,2026-01-25,2026-01-04,NONE,,
